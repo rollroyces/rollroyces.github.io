@@ -182,7 +182,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
   <div class="section-head reveal">
     <div>
       <span class="eyebrow">Full catalogue</span>
-      <h2 id="selected-heading">Selected work</h2>
+      <h2 id="selected-heading">More projects</h2>
     </div>
   </div>
 
@@ -223,22 +223,79 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       <span class="eyebrow">Long-form</span>
       <h2 id="writing-heading">Writing</h2>
     </div>
+    <a class="section-link" href="https://github.com/rollroyces/blog" rel="me noopener">Browse the repo</a>
   </div>
 
-  <div class="writing-card reveal">
-    <div class="grow">
-      <p>Long-form writing on ML for biology, applied AI tooling, and formal methods. Every draft and the full source live in <a href="https://github.com/rollroyces/blog">rollroyces/blog</a> — 7 posts, ~9,300 words.</p>
-      <ul class="work-list">
-        <li class="reveal" data-delay="1"><a href="https://github.com/rollroyces/blog/blob/main/posts/01-deepcatch-multi-modal-cfdna-fragmentomics.md">Multi-modal cfDNA fragmentomics for ultra-early cancer detection</a><span class="dash">—</span><span class="desc">Performance-weighted fusion of fragmentomics, methylation, and sequence.</span></li>
-        <li class="reveal" data-delay="2"><a href="https://github.com/rollroyces/blog/blob/main/posts/02-speaksql-9-sql-dialects-one-grammar.md">9 SQL dialects from one grammar</a><span class="dash">—</span><span class="desc">How speakSQL transpiles natural language to vendor-specific SQL.</span></li>
-        <li class="reveal" data-delay="3"><a href="https://github.com/rollroyces/blog/blob/main/posts/03-ns-blowup-100-lemmas-navier-stokes-lean-4.md">100 theorems toward Navier–Stokes regularity in Lean 4</a><span class="dash">—</span><span class="desc">Formalizing fluid dynamics with Lean 4 and Mathlib4.</span></li>
-        <li class="reveal" data-delay="4"><a href="https://github.com/rollroyces/blog/blob/main/posts/04-py-idp-production-document-ai.md">Production document AI</a><span class="dash">—</span><span class="desc">23 LLM backends, HITL review, and per-field eval reports.</span></li>
-        <li class="reveal" data-delay="5"><a href="https://github.com/rollroyces/blog/blob/main/posts/05-nl2pbip-agentic-power-bi-generation.md">Agentic Power BI generation</a><span class="dash">—</span><span class="desc">From one natural-language prompt to a Git-friendly .pbip workspace.</span></li>
-        <li class="reveal" data-delay="6"><a href="https://github.com/rollroyces/blog/blob/main/posts/06-mrnavax-mrna-cancer-therapy-toolkit.md">Eleven tools and twelve model adapters</a><span class="dash">—</span><span class="desc">A usable Python layer over the mRNA-therapy AI literature.</span></li>
-        <li class="reveal" data-delay="7"><a href="https://github.com/rollroyces/blog/blob/main/posts/07-employee-voice-analytics-hr-nlp.md">Turning exit interviews into attrition signals</a><span class="dash">—</span><span class="desc">A dual-runtime HR-NLP toolkit with privacy guardrails.</span></li>
-      </ul>
-    </div>
-  </div>
+  <p class="section-intro reveal" data-delay="1">
+    Long-form writing on ML for biology, applied AI tooling, and formal methods.
+    Every draft and the full source live in <a href="https://github.com/rollroyces/blog" rel="me noopener">rollroyces/blog</a> — 7 posts, ~9,300 words.
+  </p>
+
+  <ol class="post-list">
+    <li class="reveal" data-delay="1">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/01-deepcatch-multi-modal-cfdna-fragmentomics.md">
+        <span class="post-index">01</span>
+        <span class="post-body">
+          <span class="post-title">Multi-modal cfDNA fragmentomics for ultra-early cancer detection</span>
+          <span class="post-desc">Performance-weighted fusion of fragmentomics, methylation, and sequence.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="2">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/02-speaksql-9-sql-dialects-one-grammar.md">
+        <span class="post-index">02</span>
+        <span class="post-body">
+          <span class="post-title">9 SQL dialects from one grammar</span>
+          <span class="post-desc">How speakSQL transpiles natural language to vendor-specific SQL.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="3">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/03-ns-blowup-100-lemmas-navier-stokes-lean-4.md">
+        <span class="post-index">03</span>
+        <span class="post-body">
+          <span class="post-title">100 theorems toward Navier–Stokes regularity in Lean 4</span>
+          <span class="post-desc">Formalizing fluid dynamics with Lean 4 and Mathlib4.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="4">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/04-py-idp-production-document-ai.md">
+        <span class="post-index">04</span>
+        <span class="post-body">
+          <span class="post-title">Production document AI</span>
+          <span class="post-desc">23 LLM backends, HITL review, and per-field eval reports.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="5">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/05-nl2pbip-agentic-power-bi-generation.md">
+        <span class="post-index">05</span>
+        <span class="post-body">
+          <span class="post-title">Agentic Power BI generation</span>
+          <span class="post-desc">From one natural-language prompt to a Git-friendly .pbip workspace.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="6">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/06-mrnavax-mrna-cancer-therapy-toolkit.md">
+        <span class="post-index">06</span>
+        <span class="post-body">
+          <span class="post-title">Eleven tools and twelve model adapters</span>
+          <span class="post-desc">A usable Python layer over the mRNA-therapy AI literature.</span>
+        </span>
+      </a>
+    </li>
+    <li class="reveal" data-delay="7">
+      <a href="https://github.com/rollroyces/blog/blob/main/posts/07-employee-voice-analytics-hr-nlp.md">
+        <span class="post-index">07</span>
+        <span class="post-body">
+          <span class="post-title">Turning exit interviews into attrition signals</span>
+          <span class="post-desc">A dual-runtime HR-NLP toolkit with privacy guardrails.</span>
+        </span>
+      </a>
+    </li>
+  </ol>
 </section>
 
 <section id="contact" class="section" aria-labelledby="contact-heading">
