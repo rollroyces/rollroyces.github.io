@@ -4,8 +4,10 @@ gem "jekyll", "~> 4.3"
 gem "minima", "~> 2.5"
 
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
+  # jekyll-feed is not used: this repo has no _posts, so it only produced an
+  # empty feed. The real feed comes from the blog repo's Pages site.
   gem "jekyll-seo-tag", "~> 2.8"
+  gem "jekyll-sitemap", "~> 1.4"
 end
 
 # Windows and JRuby do not include zoneinfo files
