@@ -1,5 +1,6 @@
 title: Royce · ML × Bioinformatics Engineer
 description: ML × bioinformatics engineer — production AI for mRNA design and cfDNA cancer detection.
+url: https://rollroyces.github.io
 author:
   name: Royce
   email: roycelam@umich.edu
@@ -12,8 +13,13 @@ minima:
   skin: dark
 
 plugins:
-  - jekyll-feed
+  # jekyll-feed is deliberately NOT used here. This repository holds one
+  # single-page site and no _posts, so jekyll-feed generated a feed.xml that
+  # advertised itself and then delivered zero entries. The writing lives in
+  # the blog repository, which publishes a real feed at
+  # https://rollroyces.github.io/blog/feed.xml — the layout links that one.
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 highlighter: rouge

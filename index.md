@@ -223,17 +223,20 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       <span class="eyebrow">Long-form</span>
       <h2 id="writing-heading">Writing</h2>
     </div>
-    <a class="section-link" href="https://github.com/rollroyces/blog" rel="me noopener">Browse the repo</a>
+    <a class="section-link" href="https://rollroyces.github.io/blog/" rel="me noopener">Read online</a>
   </div>
 
   <p class="section-intro reveal" data-delay="1">
     Long-form writing on ML for biology, applied AI tooling, and formal methods.
-    Every draft and the full source live in <a href="https://github.com/rollroyces/blog" rel="me noopener">rollroyces/blog</a> — 7 posts, ~9,300 words.
+    <a href="https://rollroyces.github.io/blog/" rel="me noopener">Read online</a> or
+    <a href="https://rollroyces.github.io/blog/feed.xml" rel="me noopener">subscribe via RSS</a> —
+    7 posts, ~9,300 words. Source of truth:
+    <a href="https://github.com/rollroyces/blog" rel="me noopener">rollroyces/blog</a>.
   </p>
 
   <ol class="post-list">
     <li class="reveal" data-delay="1">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/01-deepcatch-multi-modal-cfdna-fragmentomics.md">
+      <a href="https://rollroyces.github.io/blog/deepcatch-multi-modal-cfdna-fragmentomics/">
         <span class="post-index">01</span>
         <span class="post-body">
           <span class="post-title">Multi-modal cfDNA fragmentomics for ultra-early cancer detection</span>
@@ -242,7 +245,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="2">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/02-speaksql-9-sql-dialects-one-grammar.md">
+      <a href="https://rollroyces.github.io/blog/speaksql-9-sql-dialects-one-grammar/">
         <span class="post-index">02</span>
         <span class="post-body">
           <span class="post-title">9 SQL dialects from one grammar</span>
@@ -251,7 +254,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="3">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/03-ns-blowup-100-lemmas-navier-stokes-lean-4.md">
+      <a href="https://rollroyces.github.io/blog/ns-blowup-100-lemmas-navier-stokes-lean-4/">
         <span class="post-index">03</span>
         <span class="post-body">
           <span class="post-title">100 theorems toward Navier–Stokes regularity in Lean 4</span>
@@ -260,7 +263,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="4">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/04-py-idp-production-document-ai.md">
+      <a href="https://rollroyces.github.io/blog/py-idp-production-document-ai/">
         <span class="post-index">04</span>
         <span class="post-body">
           <span class="post-title">Production document AI</span>
@@ -269,7 +272,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="5">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/05-nl2pbip-agentic-power-bi-generation.md">
+      <a href="https://rollroyces.github.io/blog/nl2pbip-agentic-power-bi-generation/">
         <span class="post-index">05</span>
         <span class="post-body">
           <span class="post-title">Agentic Power BI generation</span>
@@ -278,7 +281,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="6">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/06-mrnavax-mrna-cancer-therapy-toolkit.md">
+      <a href="https://rollroyces.github.io/blog/mrnavax-mrna-cancer-therapy-toolkit/">
         <span class="post-index">06</span>
         <span class="post-body">
           <span class="post-title">Eleven tools and twelve model adapters</span>
@@ -287,7 +290,7 @@ description: ML × bioinformatics engineer — production AI for mRNA design and
       </a>
     </li>
     <li class="reveal" data-delay="7">
-      <a href="https://github.com/rollroyces/blog/blob/main/posts/07-employee-voice-analytics-hr-nlp.md">
+      <a href="https://rollroyces.github.io/blog/employee-voice-analytics-hr-nlp/">
         <span class="post-index">07</span>
         <span class="post-body">
           <span class="post-title">Turning exit interviews into attrition signals</span>
